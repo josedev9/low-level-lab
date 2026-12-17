@@ -1,0 +1,11 @@
+build/
+scratch/
+*.o
+*.a
+*.so
+vgcore.*
+perf.data*
+*.pcap
+*.pcapng
+compile_commands.json
+.cache/
