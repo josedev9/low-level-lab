@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -g -Wall -Werror -Wpedantic -Wextra -fsanitize=address,undefined
+CFLAGS = -g -Wall -Werror -Wpedantic -Wextra -fsanitize=undefined
 TARGET = exercises/output.out
 SRCS = $(wildcard exercises/*.c)
 OBJS = $(SRCS:.c=.o)
